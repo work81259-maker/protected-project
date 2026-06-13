@@ -11,7 +11,8 @@
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 <script type="text/javascript">
    (function(){
-      emailjs.init("k2uQOrg3RblRDxu50"); // Aapki Public Key
+      // 👇 Aapki Asli Public Key 👇
+      emailjs.init("k2uQOrg3RbIRDxu50"); 
    })();
 </script>
 
@@ -1243,14 +1244,18 @@
     // ==========================================
     function sendAdminEmailAlert(subject, message) {
         var templateParams = {
-            to_email: "admin.riyaz.store@gmail.com",
+            // 👇 Aapki Asli Admin Gmail ID 👇
+            to_email: "mp4990453@gmail.com", 
             subject: subject,
             name: "Riyaz Official Store",
             message: message
         };
+        // 👇 Aapki Asli Service ID aur Template ID 👇
         emailjs.send("service_jyzfz3b", "template_84pyjax", templateParams)
             .then(function(res) { console.log('Email Sent Success: ', res.status); })
-            .catch(function(err) { console.error('Email Sent Failed: ', err); });
+            .catch(function(err) { 
+                console.error('Email Sent Failed: ', err); 
+            });
     }
 
     // ==========================================
